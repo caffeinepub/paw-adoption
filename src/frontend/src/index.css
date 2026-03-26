@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    /* Warm cream background #F6EEDF */
+    --background: 0.949 0.033 80;
+    /* Off-white header #F8F1E6 */
+    --surface: 0.959 0.022 80;
+    /* Dark espresso text #2B1F1A */
+    --foreground: 0.21 0.02 40;
+    /* Card white */
+    --card: 1 0 0;
+    --card-foreground: 0.21 0.02 40;
+    --popover: 1 0 0;
+    --popover-foreground: 0.21 0.02 40;
+    /* Primary green #2F6B55 */
+    --primary: 0.46 0.1 160;
+    --primary-foreground: 1 0 0;
+    /* Secondary warm */
+    --secondary: 0.93 0.02 75;
+    --secondary-foreground: 0.21 0.02 40;
+    /* Muted gray-brown #6B5B52 */
+    --muted: 0.93 0.015 75;
+    --muted-foreground: 0.46 0.03 45;
+    /* Accent orange #D88963 */
+    --accent: 0.71 0.12 52;
+    --accent-foreground: 1 0 0;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    /* Card border #E7D9C9 */
+    --border: 0.88 0.025 75;
+    --input: 0.88 0.025 75;
+    --ring: 0.46 0.1 160;
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.959 0.022 80;
+    --sidebar-foreground: 0.21 0.02 40;
+    --sidebar-primary: 0.46 0.1 160;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.93 0.02 75;
+    --sidebar-accent-foreground: 0.21 0.02 40;
+    --sidebar-border: 0.88 0.025 75;
+    --sidebar-ring: 0.46 0.1 160;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+}
+
+/* Paw print background pattern */
+.paw-bg {
+  background-color: oklch(var(--background));
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c8b89a' fill-opacity='0.25'%3E%3Cpath d='M30 28c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm-6-4c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm12 0c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm-6-6c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm0 20c-3.3 0-6 2.7-6 6s2.7 6 6 6 6-2.7 6-6-2.7-6-6-6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
